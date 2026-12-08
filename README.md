@@ -7,7 +7,7 @@ The portfolio has one home page and a separate component guide for each device. 
 - [Toaster oven guide](https://snehadoddamani010-cpu.github.io/hardware-teardown-portfolio/toaster-oven.html)
 - [Mobile phone guide](https://snehadoddamani010-cpu.github.io/hardware-teardown-portfolio/mobile-phone.html)
 - [Laptop guide](https://snehadoddamani010-cpu.github.io/hardware-teardown-portfolio/laptop.html)
-- [Electric oven guide](https://snehadoddamani010-cpu.github.io/hardware-teardown-portfolio/electric-oven.html)
+- [Oven diagram guide (type unconfirmed)](https://snehadoddamani010-cpu.github.io/hardware-teardown-portfolio/electric-oven.html)
 - [Electric kettle guide](https://snehadoddamani010-cpu.github.io/hardware-teardown-portfolio/electric-kettle.html)
 
 Each page shows the supplied dismantled/parts image and explains the identifiable components. Small unreadable diagram callouts are described by group instead of guessed.
